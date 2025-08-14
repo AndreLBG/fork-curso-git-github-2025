@@ -58,6 +58,7 @@ Apoie nosso projeto no [Apoia-se](apoia.se/teomewhy)
 
 Pessoas participantes:
 
+- André Bartocci
 - Igor Dammous
 - Infoslack
 - Leo Medeiros
